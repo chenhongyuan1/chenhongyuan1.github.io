@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DE3RlOCf.js";var t=e();function n({value:e,onChange:n,label:r,placeholder:i,className:a}){return(0,t.jsx)(`input`,{className:a?`search-input ${a}`:`search-input`,type:`search`,placeholder:i,"aria-label":r,value:e,onChange:e=>n(e.target.value)})}export{n as t};

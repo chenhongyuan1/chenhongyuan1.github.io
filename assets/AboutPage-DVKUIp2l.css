@@ -1,0 +1,1 @@
+:is(html:has(.about-source),body:has(.about-source)){scrollbar-gutter:auto;overflow:hidden}.about-source{background:#15131d;position:fixed;inset:0}.about-source__desktop{border:0;width:100%;height:100%;display:block}
